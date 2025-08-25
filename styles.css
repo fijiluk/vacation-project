@@ -1,0 +1,83 @@
+/* Reset default margin, padding, and border */
+body, header, h1, h2, p, section {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Set background color for the whole page */
+body {
+    background-color: #f4f6ff;          /* modified */
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif; /* modified font type */
+    color: #1f2937;                      /* modified font color */
+    font-size: 18px;                     /* px font size (>=10px) */
+    line-height: 28px;                   /* modified line-height in px */
+}
+
+/* Style the header */
+header {
+    background-color: #1f3a93;           /* modified bg */
+    color: #ffffff;
+    text-align: center;                   /* text alignment */
+    padding: 24px;                        /* modified padding */
+}
+
+/* Style the section */
+section {
+    width: 90%;                           /* modified width */
+    max-width: 920px;
+    margin: 32px auto;                    /* modified margins */
+    padding: 24px;                        /* modified padding */
+    background-color: #ffffff;            /* modified bg */
+    border-radius: 14px;                  /* modified border-radius */
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12); /* modified box-shadow */
+}
+
+/* Style the headings */
+h1 {
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    color: #0f172a;                       /* modified heading color */
+    margin: 20px 0 10px 0;
+}
+
+/* Style the paragraphs */
+p {
+    text-align: justify;                  /* modified text alignment */
+    margin-bottom: 14px;                  /* spacing under p */
+}
+
+/* Style the list */
+ul {
+    list-style: square;                   /* modified list-style */
+    margin-left: 24px;                    /* indent list */
+    margin-bottom: 16px;
+}
+
+li {
+    padding-left: 2px;
+}
+
+/* Images and figure captions */
+figure {
+    margin: 16px 0 28px 0;                /* space around figures */
+    background: #fafbff;
+    border-radius: 12px;                  /* rounded figure container */
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08); /* subtle depth */
+    overflow: hidden;                     /* clip rounded corners */
+}
+
+figure img {
+    display: block;
+    width: 100%;                          /* responsive container width */
+    height: auto;
+}
+
+figcaption {
+    font-size: 14px;                      /* px font size */
+    line-height: 22px;                    /* px line-height */
+    color: #4b5563;
+    padding: 10px 12px;                   /* padding around caption */
+}
